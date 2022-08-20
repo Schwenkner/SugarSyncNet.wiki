@@ -15,7 +15,7 @@ How to use SugarSyncNet api is explaned more in detail [here](How to use).
   gets the refresh token further used to Login to SugarSync. SugarSync provides with a kind of oauth to get the refresh token with the saves refresh token. Thus it is not necessary to store username and Password within the application. 
 * [GetAccessToken / GetAccessTokenAsync] (GetAccessToken)
 
-  the Access token is transfered with every request to SugarSync servive to authenticate the request. Prior every request the access token is feteched once from SugarSync using the refresh token.
+  the Access token is transfered with every request to SugarSync service to authenticate the request. Prior every request the access token is feteched once from SugarSync using the refresh token.
 * [Get / GetAsync] (Get)
 
   executes a Http get request to SugarSync service, used to get folder and file informations.
